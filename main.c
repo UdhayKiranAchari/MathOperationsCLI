@@ -3,7 +3,7 @@
 #include "prime.h"
 #include "palindrome.h"
 #include "armstrong.h"
-
+#include "factorial.h"
 int main()
 {
     int choice, n;
@@ -17,6 +17,7 @@ int main()
         printf("4. Check Palindrome Number\n");
         printf("5. check Armstrong Numbers\n");
         printf("6. Print Armstrong Numbers in a Range\n");
+        printf("7. print factorial number in given number\n");
         printf("0. Exit\n");
 
         printf("Enter your choice: ");
@@ -65,6 +66,10 @@ int main()
             case 6:
                 armstrong_in_range();
                 break;
+
+            case 7:
+                 factorial();
+                 break;
 
             case 0:
                 printf("Exiting...\n");

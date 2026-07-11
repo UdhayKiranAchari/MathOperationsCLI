@@ -35,13 +35,10 @@ void armstrong_in_range() {
 
     printf("Enter m and n: ");
     scanf("%d%d", &m, &n);
-
+    printf("Armstrong numbers are:\n");
     for (i = m; i <= n; i++) {
         // Check Armstrong
         if (is_armstrong(i))
-            printf("%d is an Armstrong number.\n", i);
-        else
-            printf("%d is not an Armstrong number.\n", i);
-
+            printf("%d\n",i);
     }
 }
