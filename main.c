@@ -4,6 +4,9 @@
 #include "palindrome.h"
 #include "armstrong.h"
 #include "factorial.h"
+#include "odd_or_even.h"
+#include "factors.h"
+#include "natural_number.h"
 int main()
 {
     int choice, n;
@@ -18,6 +21,13 @@ int main()
         printf("5. check Armstrong Numbers\n");
         printf("6. Print Armstrong Numbers in a Range\n");
         printf("7. print factorial number in given number\n");
+        printf("8. check odd or even numbers\n");
+        printf("9. print odd numbers in given number\n");
+        printf("10: print even numbers in given number\n");
+        printf("11. print the factors of a given number\n");
+        printf("12. print the sum of n natural numbers\n");
+        printf("13. print the natural numbers in range m and n\n");
+        printf("14. print the single digit sum in given natural numbers\n");
         printf("0. Exit\n");
 
         printf("Enter your choice: ");
@@ -68,9 +78,31 @@ int main()
                 break;
 
             case 7:
-                 factorial();
+                 factorial(n);
                  break;
-
+               
+            case 8:
+                oddEven();
+                break;    
+            case 9:
+                 printOdd();
+                 break;
+            case 10:
+                 printEven();
+                 break;   
+            case 11:
+                factors();
+                break;         
+            case 12:
+                sum_natural();
+                break;
+            case 13:
+                 range_sum();
+                 break;
+            case 14:
+                 single_digit_sum();
+                 break;  
+                            
             case 0:
                 printf("Exiting...\n");
                 break;
