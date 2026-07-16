@@ -7,6 +7,7 @@
 #include "odd_or_even.h"
 #include "factors.h"
 #include "natural_number.h"
+#include "fibonacci.h"
 int main()
 {
     int choice, n;
@@ -28,6 +29,7 @@ int main()
         printf("12. print the sum of n natural numbers\n");
         printf("13. print the natural numbers in range m and n\n");
         printf("14. print the single digit sum in given natural numbers\n");
+        printf("15. print the range of fibonacci numbers\n");
         printf("0. Exit\n");
 
         printf("Enter your choice: ");
@@ -102,7 +104,9 @@ int main()
             case 14:
                  single_digit_sum();
                  break;  
-                            
+             case 15:
+                 fibonacci_range();
+                 break;               
             case 0:
                 printf("Exiting...\n");
                 break;

@@ -1,4 +1,3 @@
-// this is a header file for fucntion declaration
 #include "imports.h"
 
 int isprime(int n);
